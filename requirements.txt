@@ -1,0 +1,3 @@
+# Зависимости Koala Time
+PySide6>=6.10
+# Для сборки EXE build_exe.bat дополнительно устанавливает pyinstaller
